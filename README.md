@@ -62,21 +62,20 @@ The exact operations performed are documented in the accompanying notebook.
 
 Representative preprocessed structural MRI scans from the four diagnostic groups are presented below.
 
-### 1. Cognitively Normal (CN)
-
-![CN Preprocessed MRI](Figures/CN_Preprocessed.png)
-
-### 2. Alzheimer's Disease (AD)
+### 1. Alzheimer's Disease (AD)
 
 ![AD Preprocessed MRI](Figures/AD_Preprocessed.png)
 
-### 3. Stable Mild Cognitive Impairment (sMCI)
+### 2. Stable Mild Cognitive Impairment (sMCI)
 
 ![sMCI Preprocessed MRI](Figures/sMCI_Preprocessed.png)
 
-### 4. Progressive Mild Cognitive Impairment (pMCI)
+### 3. Progressive Mild Cognitive Impairment (pMCI)
 
 ![pMCI Preprocessed MRI](Figures/pMCI_Preprocessed.png)
+### 4. Cognitively Normal (CN)
+
+![CN Preprocessed MRI](Figures/CN_Preprocessed.png)
 
 These examples illustrate the output of the common preprocessing workflow across the four diagnostic categories.
 
