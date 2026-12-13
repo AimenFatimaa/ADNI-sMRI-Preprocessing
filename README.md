@@ -48,7 +48,7 @@ A unified preprocessing workflow was implemented and applied consistently to all
 
 The overall preprocessing workflow is illustrated below.
 
-![Preprocessing Pipeline](figures/preprocessing_pipeline.png)
+![Preprocessing Pipeline](figures/Preprocessing pipeline.png)
 
 ### Preprocessing Implementation
 
@@ -64,19 +64,19 @@ Representative preprocessed structural MRI scans from the four diagnostic groups
 
 ### 1. Cognitively Normal (CN)
 
-![CN Preprocessed MRI](figures/CN_preprocessed.png)
+![CN Preprocessed MRI](figures/CN Preprocessed.png)
 
 ### 2. Alzheimer's Disease (AD)
 
-![AD Preprocessed MRI](figures/AD_preprocessed.png)
+![AD Preprocessed MRI](figures/AD Preprocessed.png)
 
 ### 3. Stable Mild Cognitive Impairment (sMCI)
 
-![sMCI Preprocessed MRI](figures/sMCI_preprocessed.png)
+![sMCI Preprocessed MRI](figures/sMCI Preprocessed.png)
 
 ### 4. Progressive Mild Cognitive Impairment (pMCI)
 
-![pMCI Preprocessed MRI](figures/pMCI_preprocessed.png)
+![pMCI Preprocessed MRI](figures/pMCI Preprocessed.png)
 
 These examples illustrate the output of the common preprocessing workflow across the four diagnostic categories.
 
