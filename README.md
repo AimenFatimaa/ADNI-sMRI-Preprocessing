@@ -68,7 +68,7 @@ Representative preprocessed structural MRI scans from the four diagnostic groups
 
 ### 2. Alzheimer's Disease (AD)
 
-![AD Preprocessed MRI](figures/AD_Preprocessed.png)
+![AD Preprocessed MRI](Figures/AD_Preprocessed.png)
 
 ### 3. Stable Mild Cognitive Impairment (sMCI)
 
