@@ -64,7 +64,7 @@ Representative preprocessed structural MRI scans from the four diagnostic groups
 
 ### 1. Cognitively Normal (CN)
 
-![CN Preprocessed MRI](figures/CN Preprocessed.png)
+![CN Preprocessed MRI](figures/CN_Preprocessed.png)
 
 ### 2. Alzheimer's Disease (AD)
 
